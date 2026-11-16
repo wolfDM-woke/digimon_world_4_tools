@@ -9,7 +9,7 @@ code editing tools:
 
 game mods 
  mods (`mods/`): 
- spin2win v3 Gecko codes - single player only atm unless you want to spin everyone lol
+ spin2win v4 Gecko codes - D-pad picks the spin direction, per player, so it works in multiplayer (v3 is single player only)
  aim assist Gecko codes -needs fine tuning  as it currently works at  180° of correction. genuenly hillarius shooting things behind you.
  -2 modes: Long range: finds enemies within radius 20000 , Unlimited range: no distance limit.
 All Gecko codes here are for the USA release only (GDJEB2).

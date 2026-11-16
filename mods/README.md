@@ -4,7 +4,8 @@
 
 | File | What it does |
 |---|---|
-| `spin2win_v3.txt` | Spin attack goes in the direction you hold on the D-pad (8-way, camera-relative). |
+| `spin2win_v4.txt` | Spin attack goes in the direction you hold on the D-pad (8-way, camera-relative), for each player separately: works in multiplayer. |
+| `spin2win_v3.txt` | Spin attack goes in the direction you hold on the D-pad (8-way, camera-relative). Single player only; v4 replaces it. |
 | `aim_assist.txt` | When you attack, you turn toward the nearest enemy, so your shot leaves already aimed. Two versions: long range (radius 20000) or unlimited range. Use only one. |
 
 ## Install (Dolphin)
@@ -16,5 +17,5 @@
 ## Notes
 
 - Spin2win and aim assist hook different addresses, so you can turn both on together.
-- Turn off older versions of the same code first (spin2win v1/v2, the first aim codes). Two codes hooking the same address will break the game.
+- Turn off older versions of the same code first (spin2win v1-v3: v3 and v4 hook the same addresses, so use only one; the first aim codes). Two codes hooking the same address will break the game.
 - Aim assist turns you toward the enemy on any attack, melee too, not only shots.
