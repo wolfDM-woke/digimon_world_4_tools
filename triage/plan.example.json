@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy to plan.json and edit. cmd placeholders: {fns} = file with one function per line, {fnargs} = the names inline, {out} = an output folder for the step. Paths are relative to --project. tool = the name your history log uses for it; files / rules_date = when the tool last changed (a no-gain run older than that no longer blocks the step).",
+  "before": [],
+  "after": [],
+  "steps": {
+    "permuter": {
+      "cmd": "bash -c 'while read -r f; do timeout 600 python3 ../decomp-permuter/permuter.py \"../decomp-permuter/nonmatchings/$f\" --stop-on-zero -j 4; done < {fns}'",
+      "workers": 1, "secs_per_fn": 600, "tool": "permuter"
+    },
+    "permuter-regs": {
+      "cmd": "bash -c 'while read -r f; do timeout 300 python3 ../decomp-permuter/permuter.py \"../decomp-permuter/nonmatchings/$f\" --stop-on-zero -j 4; done < {fns}'",
+      "workers": 1, "secs_per_fn": 300, "tool": "permuter"
+    }
+  }
+}

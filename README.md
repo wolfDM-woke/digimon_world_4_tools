@@ -6,6 +6,7 @@ fully finished tools:
 code editing tools:
 1. deglaze (`deglaze/`): finds "matched" decomp functions that are really copied asm
 2.  `(permuter-rolling-tools/`,) rolling and tie_merge config files for decomp-permuter.
+3. triage (`triage/`): one row per unmatched function of a dtk + objdiff project: what differs, what was tried, the next step and a priority; missing tools are skipped, not waited on
 
 game mods 
  mods (`mods/`): 
